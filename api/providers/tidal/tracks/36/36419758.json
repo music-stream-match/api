@@ -1,7 +1,9 @@
 {
   "id": "36419758",
   "providers": {
+    "deezerTrackId": "594422702",
     "tidalTrackId": "36419758",
-    "spotifyTrackId": "35bQ6dqMJ99D7XB10XIJyz"
+    "spotifyTrackId": "35bQ6dqMJ99D7XB10XIJyz",
+    "appleTrackId": "1471263830"
   }
 }
